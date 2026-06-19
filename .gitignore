@@ -1,0 +1,54 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# Virtual Environment
+zenj_venv/
+venv/
+.venv/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Matplotlib
+*.png
+*.jpg
+*.jpeg
+
+# Backup files
+*.bak
+*.tmp
+
+# Compiled Python
+*.pyc
+*.pyo
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
